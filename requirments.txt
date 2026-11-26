@@ -1,0 +1,3 @@
+cd ~/ees512-lab1
+source .venv/bin/activate
+pip freeze | grep -Ei "mne|numpy|scipy|scikit-learn|matplotlib|pandas|torch" > requirements.txt
